@@ -16,7 +16,7 @@ const EMA_PAIRS: readonly [number, number][] = [
 ];
 const ENTER_VOTES = 2;
 const EXIT_VOTES = 2;
-const BASE_ENTER_BPS = 5.0;
+const BASE_ENTER_BPS = 2.0;
 const VOL_K_ENTER = 1.0;
 const BASE_EXIT_BPS = 8.0;
 const WARMUP_MIN_BARS = 45;
